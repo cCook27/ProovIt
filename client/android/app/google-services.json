@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "787238873186",
+    "project_id": "proovit-c2c9b",
+    "storage_bucket": "proovit-c2c9b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:787238873186:android:f7aacae2dde98a94f8c93b",
+        "android_client_info": {
+          "package_name": "com.proovit.proovit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "787238873186-ues11hi021k2qj37oasujsas4nrg0fbj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-B-f85FyxT37UaBL01P0zPjjbsPacm9Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "787238873186-ues11hi021k2qj37oasujsas4nrg0fbj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

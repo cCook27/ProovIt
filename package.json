@@ -1,0 +1,11 @@
+{
+  "name": "proovit",
+  "private": true,
+  "scripts": {
+    "server:install": "npm --prefix server install",
+    "server:dev": "npm --prefix server run dev",
+    "server:start": "npm --prefix server start",
+    "client:analyze": "cd client && flutter analyze",
+    "client:test": "cd client && flutter test"
+  }
+}

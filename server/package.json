@@ -1,0 +1,20 @@
+{
+  "name": "@proovit/server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ProovIt Express API",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.52",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
+    "firebase-admin": "^14.2.0",
+    "mongodb": "^7.5.0",
+    "morgan": "^1.10.1"
+  }
+}
