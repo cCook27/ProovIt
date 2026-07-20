@@ -32,32 +32,5 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyB-skvdpSLEATpRMs2e-_KN00nojWmevRI',
-    appId: '1:787238873186:web:1c42c60144daae8ef8c93b',
-    messagingSenderId: '787238873186',
-    projectId: 'proovit-c2c9b',
-    authDomain: 'proovit-c2c9b.firebaseapp.com',
-    storageBucket: 'proovit-c2c9b.firebasestorage.app',
-    measurementId: 'G-K8X0NPVQ09',
-  );
-
-  static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyB-B-f85FyxT37UaBL01P0zPjjbsPacm9Q',
-    appId: '1:787238873186:android:f7aacae2dde98a94f8c93b',
-    messagingSenderId: '787238873186',
-    projectId: 'proovit-c2c9b',
-    storageBucket: 'proovit-c2c9b.firebasestorage.app',
-  );
-
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyA-XmqiGYTcVZ9g1vVJHFY2XAvbqgeEIPo',
-    appId: '1:787238873186:ios:9176b3572622c9b9f8c93b',
-    messagingSenderId: '787238873186',
-    projectId: 'proovit-c2c9b',
-    storageBucket: 'proovit-c2c9b.firebasestorage.app',
-    iosBundleId: 'com.proovit.proovit',
-    iosClientId:
-        '787238873186-7nujg64tif6o4fpq2f8v7rhmjj63cr2u.apps.googleusercontent.com',
-  );
+  
 }
